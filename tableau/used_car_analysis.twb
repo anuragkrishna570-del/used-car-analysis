@@ -1,0 +1,2096 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0603.1643                               -->
+<workbook original-version='18.1' source-build='2026.2.0 (20262.26.0603.1643)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='used_car_cleaned' inline='true' name='federated.0utxiz20d4ivxh13m26uk1ps8ww1' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='used_car_cleaned' name='textscan.04ei0ku0xutv5o187d4sd0i6e8xh'>
+            <connection class='textscan' directory='C:/Users/user/OneDrive/Desktop/Python/Car Analysis/Data/cleaned' filename='used_car_cleaned.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.04ei0ku0xutv5o187d4sd0i6e8xh' name='used_car_cleaned.csv' table='[used_car_cleaned#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='name' ordinal='0' />
+            <column datatype='integer' name='year' ordinal='1' />
+            <column datatype='integer' name='selling_price' ordinal='2' />
+            <column datatype='integer' name='km_driven' ordinal='3' />
+            <column datatype='string' name='fuel' ordinal='4' />
+            <column datatype='string' name='seller_type' ordinal='5' />
+            <column datatype='string' name='transmission' ordinal='6' />
+            <column datatype='string' name='owner' ordinal='7' />
+            <column datatype='string' name='brand' ordinal='8' />
+            <column datatype='integer' name='age' ordinal='9' />
+            <column datatype='string' name='km_bucket' ordinal='10' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[used_car_cleaned.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[name]</local-name>
+            <parent-name>[used_car_cleaned.csv]</parent-name>
+            <remote-alias>name</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[used_car_cleaned.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>selling_price</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[selling_price]</local-name>
+            <parent-name>[used_car_cleaned.csv]</parent-name>
+            <remote-alias>selling_price</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>km_driven</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[km_driven]</local-name>
+            <parent-name>[used_car_cleaned.csv]</parent-name>
+            <remote-alias>km_driven</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fuel</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[fuel]</local-name>
+            <parent-name>[used_car_cleaned.csv]</parent-name>
+            <remote-alias>fuel</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>seller_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[seller_type]</local-name>
+            <parent-name>[used_car_cleaned.csv]</parent-name>
+            <remote-alias>seller_type</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>transmission</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[transmission]</local-name>
+            <parent-name>[used_car_cleaned.csv]</parent-name>
+            <remote-alias>transmission</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>owner</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[owner]</local-name>
+            <parent-name>[used_car_cleaned.csv]</parent-name>
+            <remote-alias>owner</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>brand</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[brand]</local-name>
+            <parent-name>[used_car_cleaned.csv]</parent-name>
+            <remote-alias>brand</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>age</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[age]</local-name>
+            <parent-name>[used_car_cleaned.csv]</parent-name>
+            <remote-alias>age</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>km_bucket</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[km_bucket]</local-name>
+            <parent-name>[used_car_cleaned.csv]</parent-name>
+            <remote-alias>km_bucket</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column aggregation='None' datatype='integer' name='[Age (bin)]' role='dimension' type='quantitative'>
+        <calculation class='bin' decimals='0' formula='[age]' peg='0' size='2.95' />
+      </column>
+      <column caption='used_car_cleaned.csv' datatype='table' name='[__tableau_internal_object_id__].[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]' role='measure' type='quantitative' />
+      <column caption='Age' datatype='integer' default-format='n#,##0&quot;years&quot;;-#,##0&quot;years&quot;' name='[age]' role='measure' type='quantitative' />
+      <column caption='Brand' datatype='string' name='[brand]' role='dimension' type='nominal' />
+      <column caption='Fuel' datatype='string' name='[fuel]' role='dimension' type='nominal' />
+      <column caption='Km Bucket' datatype='string' name='[km_bucket]' role='dimension' type='nominal' />
+      <column caption='Km Driven' datatype='integer' default-format='n#,##0,K;-#,##0,K' name='[km_driven]' role='measure' type='quantitative' />
+      <column caption='Name' datatype='string' name='[name]' role='dimension' type='nominal' />
+      <column caption='Owner' datatype='string' name='[owner]' role='dimension' type='nominal' />
+      <column aggregation='CountD' caption='Seller Type' datatype='string' name='[seller_type]' role='dimension' type='nominal' />
+      <column caption='Selling Price' datatype='integer' default-format='n#,##0,K;-#,##0,K' name='[selling_price]' role='measure' type='quantitative' />
+      <column caption='Transmission' datatype='string' name='[transmission]' role='dimension' type='nominal' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <group caption='Action (Brand)' hidden='true' name='[Action (Brand)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[brand]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (Fuel)' hidden='true' name='[Action (Fuel)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[fuel]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (Transmission)' hidden='true' name='[Action (Transmission)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[transmission]' />
+        </groupfilter>
+      </group>
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/user/AppData/Local/Temp/TableauTemp/#TableauTemp_0m802gx17gufhg1dtk5h300vznn4.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='07/20/2026 08:54:11 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>name</remote-alias>
+              <ordinal>0</ordinal>
+              <family>used_car_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1159</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>year</remote-alias>
+              <ordinal>1</ordinal>
+              <family>used_car_cleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>25</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>selling_price</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[selling_price]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>selling_price</remote-alias>
+              <ordinal>2</ordinal>
+              <family>used_car_cleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>339</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>km_driven</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[km_driven]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>km_driven</remote-alias>
+              <ordinal>3</ordinal>
+              <family>used_car_cleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>513</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>fuel</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[fuel]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>fuel</remote-alias>
+              <ordinal>4</ordinal>
+              <family>used_car_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>seller_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[seller_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>seller_type</remote-alias>
+              <ordinal>5</ordinal>
+              <family>used_car_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>transmission</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[transmission]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>transmission</remote-alias>
+              <ordinal>6</ordinal>
+              <family>used_car_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>owner</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[owner]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>owner</remote-alias>
+              <ordinal>7</ordinal>
+              <family>used_car_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>brand</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[brand]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>brand</remote-alias>
+              <ordinal>8</ordinal>
+              <family>used_car_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>26</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>age</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>age</remote-alias>
+              <ordinal>9</ordinal>
+              <family>used_car_cleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>25</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>km_bucket</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[km_bucket]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>km_bucket</remote-alias>
+              <ordinal>10</ordinal>
+              <family>used_car_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout common-percentage='1' dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' user-set-layout-v2='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='used_car_cleaned.csv' id='used_car_cleaned.csv_ABD5C393048C4E84B4F2B13BCA89D8CA'>
+            <properties context=''>
+              <relation connection='textscan.04ei0ku0xutv5o187d4sd0i6e8xh' name='used_car_cleaned.csv' table='[used_car_cleaned#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='name' ordinal='0' />
+                  <column datatype='integer' name='year' ordinal='1' />
+                  <column datatype='integer' name='selling_price' ordinal='2' />
+                  <column datatype='integer' name='km_driven' ordinal='3' />
+                  <column datatype='string' name='fuel' ordinal='4' />
+                  <column datatype='string' name='seller_type' ordinal='5' />
+                  <column datatype='string' name='transmission' ordinal='6' />
+                  <column datatype='string' name='owner' ordinal='7' />
+                  <column datatype='string' name='brand' ordinal='8' />
+                  <column datatype='integer' name='age' ordinal='9' />
+                  <column datatype='string' name='km_bucket' ordinal='10' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Filter 1 (generated)' name='[Action1_D0B17A946082458491932C26A8E79AC6]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Used car analysis dashboard' type='sheet' worksheet='Sheet 2' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Used car analysis dashboard' />
+      </command>
+    </action>
+    <action caption='Filter 2 (generated)' name='[Action2_39403A8EB05C4CE59FE1C069AF1FC419]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Used car analysis dashboard' type='sheet' worksheet='Sheet 7' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Used car analysis dashboard' />
+      </command>
+    </action>
+    <action caption='Filter 3 (generated)' name='[Action3_675C4A997C384CF0B409362A41F27A1E]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Used car analysis dashboard' type='sheet' worksheet='Sheet 9' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Used car analysis dashboard' />
+      </command>
+    </action>
+    <action caption='Filter 4 (generated)' name='[Action4_A49604EBC05A4F2282825F7569D51586]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Used car analysis dashboard' type='sheet' worksheet='Sheet 10' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Used car analysis dashboard' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <layout-options>
+        <title>
+          <formatted-text />
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='used_car_cleaned' name='federated.0utxiz20d4ivxh13m26uk1ps8ww1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0utxiz20d4ivxh13m26uk1ps8ww1'>
+            <column caption='Brand' datatype='string' name='[brand]' role='dimension' type='nominal' />
+            <column-instance column='[name]' derivation='Count' name='[cnt:name:qk]' pivot='key' type='quantitative' />
+            <column caption='Fuel' datatype='string' name='[fuel]' role='dimension' type='nominal' />
+            <column caption='Name' datatype='string' name='[name]' role='dimension' type='nominal' />
+            <column caption='Transmission' datatype='string' name='[transmission]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]'>
+            <groupfilter function='level-members' level='[brand]' user:ui-action-filter='[Action1_D0B17A946082458491932C26A8E79AC6]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]'>
+            <groupfilter function='member' level='[fuel]' member='&quot;Diesel&quot;' user:ui-action-filter='[Action2_39403A8EB05C4CE59FE1C069AF1FC419]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]'>
+            <groupfilter function='level-members' level='[transmission]' user:ui-action-filter='[Action3_675C4A997C384CF0B409362A41F27A1E]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='width-header' value='52' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' scope='rows' value='auto' />
+            <format attr='font-size' scope='rows' value='9' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='font-size' value='9' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[cnt:name:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='36'><![CDATA[<[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[cnt:name:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontsize='14'>Total cars</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{2BD97A4D-9249-4720-954B-E9FDB7F6C9AD}' />
+    </worksheet>
+    <worksheet name='Sheet 10'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Seller Type vs Average Selling Price</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='used_car_cleaned' name='federated.0utxiz20d4ivxh13m26uk1ps8ww1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0utxiz20d4ivxh13m26uk1ps8ww1'>
+            <column-instance column='[selling_price]' derivation='Avg' name='[avg:selling_price:qk]' pivot='key' type='quantitative' />
+            <column caption='Brand' datatype='string' name='[brand]' role='dimension' type='nominal' />
+            <column caption='Fuel' datatype='string' name='[fuel]' role='dimension' type='nominal' />
+            <column-instance column='[seller_type]' derivation='None' name='[none:seller_type:nk]' pivot='key' type='nominal' />
+            <column aggregation='CountD' caption='Seller Type' datatype='string' name='[seller_type]' role='dimension' type='nominal' />
+            <column caption='Selling Price' datatype='integer' default-format='n#,##0,K;-#,##0,K' name='[selling_price]' role='measure' type='quantitative' />
+            <column caption='Transmission' datatype='string' name='[transmission]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]'>
+            <groupfilter function='level-members' level='[brand]' user:ui-action-filter='[Action1_D0B17A946082458491932C26A8E79AC6]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]'>
+            <groupfilter function='member' level='[fuel]' member='&quot;Diesel&quot;' user:ui-action-filter='[Action2_39403A8EB05C4CE59FE1C069AF1FC419]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]'>
+            <groupfilter function='level-members' level='[transmission]' user:ui-action-filter='[Action3_675C4A997C384CF0B409362A41F27A1E]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:seller_type:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:selling_price:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:seller_type:nk]</rows>
+        <cols>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:selling_price:qk]</cols>
+      </table>
+      <simple-id uuid='{217FA0D2-04E2-4736-9D8C-6D934156C55B}' />
+    </worksheet>
+    <worksheet name='Sheet 11'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Age vs selling price&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='used_car_cleaned' name='federated.0utxiz20d4ivxh13m26uk1ps8ww1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0utxiz20d4ivxh13m26uk1ps8ww1'>
+            <column caption='Age' datatype='integer' default-format='n#,##0&quot;years&quot;;-#,##0&quot;years&quot;' name='[age]' role='measure' type='quantitative' />
+            <column-instance column='[selling_price]' derivation='Avg' name='[avg:selling_price:qk]' pivot='key' type='quantitative' />
+            <column caption='Brand' datatype='string' name='[brand]' role='dimension' type='nominal' />
+            <column caption='Fuel' datatype='string' name='[fuel]' role='dimension' type='nominal' />
+            <column-instance column='[age]' derivation='None' name='[none:age:qk]' pivot='key' type='quantitative' />
+            <column caption='Selling Price' datatype='integer' default-format='n#,##0,K;-#,##0,K' name='[selling_price]' role='measure' type='quantitative' />
+            <column caption='Transmission' datatype='string' name='[transmission]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]'>
+            <groupfilter function='level-members' level='[brand]' user:ui-action-filter='[Action1_D0B17A946082458491932C26A8E79AC6]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]'>
+            <groupfilter function='member' level='[fuel]' member='&quot;Diesel&quot;' user:ui-action-filter='[Action2_39403A8EB05C4CE59FE1C069AF1FC419]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]'>
+            <groupfilter function='level-members' level='[transmission]' user:ui-action-filter='[Action3_675C4A997C384CF0B409362A41F27A1E]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:selling_price:qk]</rows>
+        <cols>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:age:qk]</cols>
+      </table>
+      <simple-id uuid='{0AD9EC63-C8DA-41E5-BA4A-5CE6804837C7}' />
+    </worksheet>
+    <worksheet name='Sheet 12'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Km bucket vs selling price</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='used_car_cleaned' name='federated.0utxiz20d4ivxh13m26uk1ps8ww1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0utxiz20d4ivxh13m26uk1ps8ww1'>
+            <column-instance column='[selling_price]' derivation='Avg' name='[avg:selling_price:qk]' pivot='key' type='quantitative' />
+            <column caption='Brand' datatype='string' name='[brand]' role='dimension' type='nominal' />
+            <column caption='Fuel' datatype='string' name='[fuel]' role='dimension' type='nominal' />
+            <column caption='Km Bucket' datatype='string' name='[km_bucket]' role='dimension' type='nominal' />
+            <column-instance column='[km_bucket]' derivation='None' name='[none:km_bucket:nk]' pivot='key' type='nominal' />
+            <column caption='Selling Price' datatype='integer' default-format='n#,##0,K;-#,##0,K' name='[selling_price]' role='measure' type='quantitative' />
+            <column caption='Transmission' datatype='string' name='[transmission]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]'>
+            <groupfilter function='level-members' level='[brand]' user:ui-action-filter='[Action1_D0B17A946082458491932C26A8E79AC6]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]'>
+            <groupfilter function='member' level='[fuel]' member='&quot;Diesel&quot;' user:ui-action-filter='[Action2_39403A8EB05C4CE59FE1C069AF1FC419]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]'>
+            <groupfilter function='level-members' level='[transmission]' user:ui-action-filter='[Action3_675C4A997C384CF0B409362A41F27A1E]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:km_bucket:nk]</rows>
+        <cols>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:selling_price:qk]</cols>
+      </table>
+      <simple-id uuid='{0583CDD1-2EFC-4C46-81C5-16F18481E7BA}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Top brands</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='used_car_cleaned' name='federated.0utxiz20d4ivxh13m26uk1ps8ww1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0utxiz20d4ivxh13m26uk1ps8ww1'>
+            <column caption='Brand' datatype='string' name='[brand]' role='dimension' type='nominal' />
+            <column-instance column='[brand]' derivation='Count' name='[cnt:brand:qk]' pivot='key' type='quantitative' />
+            <column caption='Fuel' datatype='string' name='[fuel]' role='dimension' type='nominal' />
+            <column-instance column='[brand]' derivation='None' name='[none:brand:nk]' pivot='key' type='nominal' />
+            <column caption='Transmission' datatype='string' name='[transmission]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]'>
+            <groupfilter function='member' level='[fuel]' member='&quot;Diesel&quot;' user:ui-action-filter='[Action2_39403A8EB05C4CE59FE1C069AF1FC419]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]'>
+            <groupfilter function='level-members' level='[transmission]' user:ui-action-filter='[Action3_675C4A997C384CF0B409362A41F27A1E]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:brand:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[cnt:brand:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.3293370008468628' />
+                <format attr='mark-color' value='#666666' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:brand:nk]</rows>
+        <cols>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[cnt:brand:qk]</cols>
+      </table>
+      <simple-id uuid='{DA938F4D-A731-4076-AEE1-46AFC4B98EF2}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Top brands by selling price</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='used_car_cleaned' name='federated.0utxiz20d4ivxh13m26uk1ps8ww1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0utxiz20d4ivxh13m26uk1ps8ww1'>
+            <column-instance column='[selling_price]' derivation='Avg' name='[avg:selling_price:qk]' pivot='key' type='quantitative' />
+            <column caption='Brand' datatype='string' name='[brand]' role='dimension' type='nominal' />
+            <column caption='Fuel' datatype='string' name='[fuel]' role='dimension' type='nominal' />
+            <column-instance column='[brand]' derivation='None' name='[none:brand:nk]' pivot='key' type='nominal' />
+            <column caption='Selling Price' datatype='integer' default-format='n#,##0,K;-#,##0,K' name='[selling_price]' role='measure' type='quantitative' />
+            <column caption='Transmission' datatype='string' name='[transmission]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]'>
+            <groupfilter function='level-members' level='[brand]' user:ui-action-filter='[Action1_D0B17A946082458491932C26A8E79AC6]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]'>
+            <groupfilter function='member' level='[fuel]' member='&quot;Diesel&quot;' user:ui-action-filter='[Action2_39403A8EB05C4CE59FE1C069AF1FC419]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]'>
+            <groupfilter function='level-members' level='[transmission]' user:ui-action-filter='[Action3_675C4A997C384CF0B409362A41F27A1E]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:brand:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:selling_price:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#59a14f' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:brand:nk]</rows>
+        <cols>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:selling_price:qk]</cols>
+      </table>
+      <simple-id uuid='{6F8D995A-1CC7-47BB-9731-37D182716616}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <layout-options>
+        <title>
+          <formatted-text />
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='used_car_cleaned' name='federated.0utxiz20d4ivxh13m26uk1ps8ww1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0utxiz20d4ivxh13m26uk1ps8ww1'>
+            <column-instance column='[selling_price]' derivation='Avg' name='[avg:selling_price:qk]' pivot='key' type='quantitative' />
+            <column caption='Brand' datatype='string' name='[brand]' role='dimension' type='nominal' />
+            <column caption='Fuel' datatype='string' name='[fuel]' role='dimension' type='nominal' />
+            <column caption='Selling Price' datatype='integer' default-format='n#,##0,K;-#,##0,K' name='[selling_price]' role='measure' type='quantitative' />
+            <column caption='Transmission' datatype='string' name='[transmission]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]'>
+            <groupfilter function='level-members' level='[brand]' user:ui-action-filter='[Action1_D0B17A946082458491932C26A8E79AC6]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]'>
+            <groupfilter function='member' level='[fuel]' member='&quot;Diesel&quot;' user:ui-action-filter='[Action2_39403A8EB05C4CE59FE1C069AF1FC419]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]'>
+            <groupfilter function='level-members' level='[transmission]' user:ui-action-filter='[Action3_675C4A997C384CF0B409362A41F27A1E]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='tick-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <text column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:selling_price:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='36'><![CDATA[<[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:selling_price:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontname='Benton Sans Book' fontsize='14'>Average Selling Price</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1.1974033117294312' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{015567E9-E477-4DB3-A008-8AC0B714749A}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='used_car_cleaned' name='federated.0utxiz20d4ivxh13m26uk1ps8ww1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0utxiz20d4ivxh13m26uk1ps8ww1'>
+            <column-instance column='[km_driven]' derivation='Avg' name='[avg:km_driven:qk]' pivot='key' type='quantitative' />
+            <column caption='Brand' datatype='string' name='[brand]' role='dimension' type='nominal' />
+            <column caption='Fuel' datatype='string' name='[fuel]' role='dimension' type='nominal' />
+            <column caption='Km Driven' datatype='integer' default-format='n#,##0,K;-#,##0,K' name='[km_driven]' role='measure' type='quantitative' />
+            <column caption='Transmission' datatype='string' name='[transmission]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]'>
+            <groupfilter function='level-members' level='[brand]' user:ui-action-filter='[Action1_D0B17A946082458491932C26A8E79AC6]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]'>
+            <groupfilter function='member' level='[fuel]' member='&quot;Diesel&quot;' user:ui-action-filter='[Action2_39403A8EB05C4CE59FE1C069AF1FC419]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]'>
+            <groupfilter function='level-members' level='[transmission]' user:ui-action-filter='[Action3_675C4A997C384CF0B409362A41F27A1E]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:km_driven:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='36'><![CDATA[<[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:km_driven:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontsize='14'>Average Km driven</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{73F5E917-9E28-459E-A89B-97CCE1240C86}' />
+    </worksheet>
+    <worksheet name='Sheet 6'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='used_car_cleaned' name='federated.0utxiz20d4ivxh13m26uk1ps8ww1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0utxiz20d4ivxh13m26uk1ps8ww1'>
+            <column caption='Age' datatype='integer' default-format='n#,##0&quot;years&quot;;-#,##0&quot;years&quot;' name='[age]' role='measure' type='quantitative' />
+            <column-instance column='[age]' derivation='Avg' name='[avg:age:qk]' pivot='key' type='quantitative' />
+            <column caption='Brand' datatype='string' name='[brand]' role='dimension' type='nominal' />
+            <column caption='Fuel' datatype='string' name='[fuel]' role='dimension' type='nominal' />
+            <column caption='Transmission' datatype='string' name='[transmission]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]'>
+            <groupfilter function='level-members' level='[brand]' user:ui-action-filter='[Action1_D0B17A946082458491932C26A8E79AC6]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]'>
+            <groupfilter function='member' level='[fuel]' member='&quot;Diesel&quot;' user:ui-action-filter='[Action2_39403A8EB05C4CE59FE1C069AF1FC419]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]'>
+            <groupfilter function='level-members' level='[transmission]' user:ui-action-filter='[Action3_675C4A997C384CF0B409362A41F27A1E]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:age:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='36'><![CDATA[<[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:age:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontsize='14'>Average age</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{FF416BFD-7810-43B9-9D22-1C6E02290DB4}' />
+    </worksheet>
+    <worksheet name='Sheet 7'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Fuel distribution&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='used_car_cleaned' name='federated.0utxiz20d4ivxh13m26uk1ps8ww1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0utxiz20d4ivxh13m26uk1ps8ww1'>
+            <column caption='Brand' datatype='string' name='[brand]' role='dimension' type='nominal' />
+            <column-instance column='[name]' derivation='Count' name='[cnt:name:qk]' pivot='key' type='quantitative' />
+            <column caption='Fuel' datatype='string' name='[fuel]' role='dimension' type='nominal' />
+            <column caption='Name' datatype='string' name='[name]' role='dimension' type='nominal' />
+            <column-instance column='[fuel]' derivation='None' name='[none:fuel:nk]' pivot='key' type='nominal' />
+            <column caption='Transmission' datatype='string' name='[transmission]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]'>
+            <groupfilter function='level-members' level='[brand]' user:ui-action-filter='[Action1_D0B17A946082458491932C26A8E79AC6]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]'>
+            <groupfilter function='level-members' level='[transmission]' user:ui-action-filter='[Action3_675C4A997C384CF0B409362A41F27A1E]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:fuel:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[cnt:name:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:fuel:nk]</rows>
+        <cols>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[cnt:name:qk]</cols>
+      </table>
+      <simple-id uuid='{4EE71925-9AC2-41AD-9953-FC24F60FDCB0}' />
+    </worksheet>
+    <worksheet name='Sheet 8'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Owner vs Selling price&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='used_car_cleaned' name='federated.0utxiz20d4ivxh13m26uk1ps8ww1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0utxiz20d4ivxh13m26uk1ps8ww1'>
+            <column-instance column='[selling_price]' derivation='Avg' name='[avg:selling_price:qk]' pivot='key' type='quantitative' />
+            <column caption='Brand' datatype='string' name='[brand]' role='dimension' type='nominal' />
+            <column caption='Fuel' datatype='string' name='[fuel]' role='dimension' type='nominal' />
+            <column-instance column='[owner]' derivation='None' name='[none:owner:nk]' pivot='key' type='nominal' />
+            <column caption='Owner' datatype='string' name='[owner]' role='dimension' type='nominal' />
+            <column caption='Selling Price' datatype='integer' default-format='n#,##0,K;-#,##0,K' name='[selling_price]' role='measure' type='quantitative' />
+            <column caption='Transmission' datatype='string' name='[transmission]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]'>
+            <groupfilter function='level-members' level='[brand]' user:ui-action-filter='[Action1_D0B17A946082458491932C26A8E79AC6]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]'>
+            <groupfilter function='member' level='[fuel]' member='&quot;Diesel&quot;' user:ui-action-filter='[Action2_39403A8EB05C4CE59FE1C069AF1FC419]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]'>
+            <groupfilter function='level-members' level='[transmission]' user:ui-action-filter='[Action3_675C4A997C384CF0B409362A41F27A1E]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:owner:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:selling_price:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Transmission)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:owner:nk]</rows>
+        <cols>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:selling_price:qk]</cols>
+      </table>
+      <simple-id uuid='{A91DBF06-3C66-4E8A-8ACC-D2A46755D541}' />
+    </worksheet>
+    <worksheet name='Sheet 9'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Transmission vs Average selling price
+</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='used_car_cleaned' name='federated.0utxiz20d4ivxh13m26uk1ps8ww1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0utxiz20d4ivxh13m26uk1ps8ww1'>
+            <column-instance column='[selling_price]' derivation='Avg' name='[avg:selling_price:qk]' pivot='key' type='quantitative' />
+            <column caption='Brand' datatype='string' name='[brand]' role='dimension' type='nominal' />
+            <column caption='Fuel' datatype='string' name='[fuel]' role='dimension' type='nominal' />
+            <column-instance column='[transmission]' derivation='None' name='[none:transmission:nk]' pivot='key' type='nominal' />
+            <column caption='Selling Price' datatype='integer' default-format='n#,##0,K;-#,##0,K' name='[selling_price]' role='measure' type='quantitative' />
+            <column caption='Transmission' datatype='string' name='[transmission]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]'>
+            <groupfilter function='level-members' level='[brand]' user:ui-action-filter='[Action1_D0B17A946082458491932C26A8E79AC6]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]'>
+            <groupfilter function='member' level='[fuel]' member='&quot;Diesel&quot;' user:ui-action-filter='[Action2_39403A8EB05C4CE59FE1C069AF1FC419]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Fuel)]</column>
+            <column>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[Action (Brand)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:transmission:nk]</rows>
+        <cols>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[avg:selling_price:qk]</cols>
+      </table>
+      <simple-id uuid='{A450E71B-59AE-4933-A2BA-0C08C829F75D}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Used car analysis dashboard'>
+      <style>
+        <style-rule element='dash-title'>
+          <format attr='font-size' value='36' />
+          <format attr='font-weight' value='bold' />
+          <format attr='color' value='#333333' />
+          <format attr='text-align' value='center' />
+          <format attr='background-color' value='#f2f9f9' />
+          <format attr='border-style' value='dotted' />
+        </style-rule>
+      </style>
+      <size maxheight='2051' maxwidth='1807' minheight='1551' minwidth='1707' sizing-mode='range' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98968' id='23' param='vert' type-v2='layout-flow' w='99062' x='469' y='516'>
+            <zone h='5803' id='24' type-v2='title' w='99062' x='469' y='516'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='93165' id='21' type-v2='layout-basic' w='99062' x='469' y='6319'>
+              <zone h='51405' id='3' param='vert' type-v2='layout-flow' w='99062' x='469' y='6319'>
+                <zone h='11154' id='5' param='horz' type-v2='layout-flow' w='99062' x='469' y='6319'>
+                  <zone fixed-size='383' h='11154' id='7' is-fixed='true' name='Sheet 1' w='22906' x='469' y='6319'>
+                    <layout-cache fixed-size-h='129' type-h='fixed' type-w='fixed' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone fixed-size='700' h='11154' id='6' is-fixed='true' name='Sheet 4' w='25385' x='23375' y='6319'>
+                    <layout-cache fixed-size-h='127' type-h='fixed' type-w='fixed' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone fixed-size='658' h='11154' id='8' is-fixed='true' name='Sheet 5' w='25385' x='48760' y='6319'>
+                    <layout-cache fixed-size-h='164' type-h='fixed' type-w='fixed' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone fixed-size='987' h='11154' id='9' is-fixed='true' name='Sheet 6' w='25386' x='74145' y='6319'>
+                    <layout-cache fixed-size-h='165' type-h='fixed' type-w='fixed' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+                <zone h='40251' id='10' param='horz' type-v2='layout-flow' w='99062' x='469' y='17473'>
+                  <zone h='40251' id='11' name='Sheet 2' w='49531' x='469' y='17473'>
+                    <layout-cache fixed-size-h='633' minwidth='220' type-h='fixed' type-w='scalable' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='40251' id='12' name='Sheet 3' w='49531' x='50000' y='17473'>
+                    <layout-cache fixed-size-h='653' minwidth='220' type-h='fixed' type-w='scalable' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+              <zone h='16933' id='13' param='horz' type-v2='layout-flow' w='99062' x='469' y='57724'>
+                <zone h='16933' id='14' name='Sheet 7' w='31458' x='469' y='57724'>
+                  <layout-cache minwidth='180' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='16933' id='15' name='Sheet 8' w='36144' x='31927' y='57724'>
+                  <layout-cache minwidth='260' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='16933' id='16' name='Sheet 9' w='31458' x='68071' y='57724'>
+                  <layout-cache minwidth='180' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone h='24827' id='17' param='horz' type-v2='layout-flow' w='99062' x='469' y='74657'>
+                <zone h='24827' id='18' name='Sheet 10' w='34759' x='469' y='74657'>
+                  <layout-cache minwidth='240' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='24827' id='19' name='Sheet 11' w='31888' x='35228' y='74657'>
+                  <layout-cache minwidth='191' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='24827' id='20' name='Sheet 12' w='32415' x='67116' y='74657'>
+                  <layout-cache minwidth='200' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='3300' minheight='3300' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='26' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98968' id='25' param='vert' type-v2='layout-flow' w='99062' x='469' y='516'>
+                <zone h='5803' id='24' type-v2='title' w='99062' x='469' y='516'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='220' h='11154' id='7' is-fixed='true' name='Sheet 1' w='22906' x='469' y='6319'>
+                  <layout-cache fixed-size-h='129' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='220' h='11154' id='6' is-fixed='true' name='Sheet 4' w='25385' x='23375' y='6319'>
+                  <layout-cache fixed-size-h='127' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='220' h='11154' id='8' is-fixed='true' name='Sheet 5' w='25385' x='48760' y='6319'>
+                  <layout-cache fixed-size-h='164' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='220' h='11154' id='9' is-fixed='true' name='Sheet 6' w='25386' x='74145' y='6319'>
+                  <layout-cache fixed-size-h='165' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='40251' id='11' is-fixed='true' name='Sheet 2' w='49531' x='469' y='17473'>
+                  <layout-cache fixed-size-h='633' minwidth='220' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='40251' id='12' is-fixed='true' name='Sheet 3' w='49531' x='50000' y='17473'>
+                  <layout-cache fixed-size-h='653' minwidth='220' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='16933' id='14' is-fixed='true' name='Sheet 7' w='31458' x='469' y='57724'>
+                  <layout-cache minwidth='180' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='16933' id='15' is-fixed='true' name='Sheet 8' w='36144' x='31927' y='57724'>
+                  <layout-cache minwidth='260' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='16933' id='16' is-fixed='true' name='Sheet 9' w='31458' x='68071' y='57724'>
+                  <layout-cache minwidth='180' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='24827' id='18' is-fixed='true' name='Sheet 10' w='34759' x='469' y='74657'>
+                  <layout-cache minwidth='240' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='24827' id='19' is-fixed='true' name='Sheet 11' w='31888' x='35228' y='74657'>
+                  <layout-cache minwidth='191' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='24827' id='20' is-fixed='true' name='Sheet 12' w='32415' x='67116' y='74657'>
+                  <layout-cache minwidth='200' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{11C3DF32-08F9-4698-AAE9-D4A97269DF0C}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8B08C890-EA2C-4A98-87D8-4C42AA7D777A}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{94A66E9C-9AC9-4A6A-8DA1-35CAE063CDD6}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{BFF76C97-F234-4D82-87F4-841E447D1AE1}' />
+    </window>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{D8251D30-D605-4DBB-8E96-A1C47ADC5FDD}' />
+    </window>
+    <window class='worksheet' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E2C26B5B-4824-4FD1-8D58-CCFF0A634082}' />
+    </window>
+    <window class='worksheet' name='Sheet 6'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B155BDEB-4E47-4B85-B305-1A3205CE8500}' />
+    </window>
+    <window class='worksheet' name='Sheet 7'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{21462215-BC9E-4A45-8975-90A543A36B8B}' />
+    </window>
+    <window class='worksheet' name='Sheet 8'>
+      <cards>
+        <edge name='left'>
+          <strip size='103'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{05A655D9-EF0A-4CB2-9180-03BC992C1D0D}' />
+    </window>
+    <window class='worksheet' name='Sheet 9'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{42C46D68-2B6F-44DC-A17E-E8A7B8BAD4AB}' />
+    </window>
+    <window class='worksheet' name='Sheet 10'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F5C45993-7FB3-47E7-995D-74FAB10972B6}' />
+    </window>
+    <window class='worksheet' name='Sheet 11'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{BC0D4021-2C9A-443C-8E20-46BC3CF13C41}' />
+    </window>
+    <window class='worksheet' name='Sheet 12'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{25177316-43F3-43E7-899A-DEAEA3B5530B}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Used car analysis dashboard'>
+      <viewpoints>
+        <viewpoint name='Sheet 1' />
+        <viewpoint name='Sheet 10' />
+        <viewpoint name='Sheet 11'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 12' />
+        <viewpoint name='Sheet 2' />
+        <viewpoint name='Sheet 3' />
+        <viewpoint name='Sheet 4' />
+        <viewpoint name='Sheet 5' />
+        <viewpoint name='Sheet 6' />
+        <viewpoint name='Sheet 7'>
+          <selection-collection>
+            <tuple-selection>
+              <tuple-reference>
+                <tuple-descriptor>
+                  <pane-descriptor>
+                    <x-fields>
+                      <field>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[cnt:name:qk]</field>
+                    </x-fields>
+                    <y-fields>
+                      <field>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:fuel:nk]</field>
+                    </y-fields>
+                  </pane-descriptor>
+                  <columns>
+                    <field>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[cnt:name:qk]</field>
+                    <field>[federated.0utxiz20d4ivxh13m26uk1ps8ww1].[none:fuel:nk]</field>
+                  </columns>
+                </tuple-descriptor>
+                <tuple>
+                  <value>1800</value>
+                  <value>&quot;Diesel&quot;</value>
+                </tuple>
+              </tuple-reference>
+            </tuple-selection>
+          </selection-collection>
+        </viewpoint>
+        <viewpoint name='Sheet 8' />
+        <viewpoint name='Sheet 9' />
+      </viewpoints>
+      <active id='14' />
+      <simple-id uuid='{7C9E0BB9-C275-4FAE-BA55-7AA0E1B06C35}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Used car analysis dashboard' width='192'>
+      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
+      AABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>
